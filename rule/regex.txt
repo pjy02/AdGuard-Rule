@@ -1,6 +1,6 @@
 ! Title: regex
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-11-29 03:27:34
+! Update time: 2026-11-29 13:08:09
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -96,35 +96,48 @@
 ||impservice*.youdao.com^
 ||d*.ruiwen.com^
 ||ping.*.sogou.com^
-||xscp0*xq.com^
 ||adsmogo*.*^
 ||ssc.southpark*^
 ||adservice*.*^
-||ac*.786ip.com^
-||xdyn0*jy.com^
 ||xn--wxtr9fwyxk9c.*^
-||d*.xinshipu.com^
 ||p*-ad-sign.byteimg.com^
 ||at*.doubanio.com^
-||dm*.yxlady.com^
 ||same*.stockstar.com^
 ||gg*.miguvideo.com^
 ||dsp*.youdao.com^
 ||guanggao*.*^
-||hhba0*kdh.com^
 ||adsh*.*^
 @@||tongji.*kuwo.cn^
 ||minero-proxy-*.sh^
 ||qchannel*.cn^
 ||tracker*.qcloud.com^
 ||adwords*.*^
+||allyes.
+||icast.
+||gg.
+||union.
+||ad.
+||ads.
+||cnzz.
+||adsfile.
+||adserver.
+||adpic.
+||sax.sina.
+||biz5.
+||adsense.
+||xmindchina.
+||ggg.
+||admaster.
+||googleadservices.
+||saxs.sina.
+||adsame.
+||onetrust.
 ||adx.
 ||adx-
 ||adsfs.
 ||adsdk.
 MRelateFeedAd
 ||adsmind.
-||adsfile.
 ||bigdata.
 ||sell*.etlong.com^
 ||smartads.
@@ -134,11 +147,9 @@ MRelateFeedAd
 ||adstats.
 ||toujing*.top^
 ||popup.*.js*
-||ggg.
 ||advert.
 ||irs01.
 ||advert-
-||allyes.
 ||adcolony.
 ||advertising.
 ||showad*
@@ -158,22 +169,18 @@ getAds|
 ||appjiagu.
 ||img.piaosugo.com*.jpg
 ||adsmis.
-||adserver.
 ||sense-*.tapdb.net^
 ||pc.min.js*
 ||minero-proxy-*now.sh
 ||pagead2.
 ||guangyaoli.
-||adsense.
 ||ading.
 ||googleads.
 ||umengacs.
 ||ads-
-||ad.
 piao.js|
 oHead6205.appendChild( oScript6205);
 ||ad-
-||ads.
 ||vali-g1.cp31.ott.cibntv.net*.mp4
 ||adxapi.
 ||adsence.
@@ -183,19 +190,6 @@ advertisers.js|
 ||yazhouyu.
 ||advertise.
 ||ap*.pl520.com^
-||icast.
-||gg.
-||union.
-||adpic.
-||cnzz.
-||sax.sina.
-||biz5.
-||xmindchina.
-||admaster.
-||googleadservices.
-||saxs.sina.
-||adsame.
-||onetrust.
 ||reachableads-av.*.amazonaws.com^
 ||pijama.*.elasticbeanstalk.com^
 ||ads*.dfiles.eu^
@@ -224,10 +218,12 @@ rgmechanicsgames.com*VPN.exe
 ||itechpost.com*adbk
 @@||cdn*.porn300.com^
 ||158.247.208.
+||cas.*.criteo.com^
 ||buzzer.xhamster*
 |167.206.10.148^
 ||fxhpaoxqyajvmdg.
 ||advertising.civitai.
+||ad*.aginomoto.com
 ||pangolin-sdk-toutiao*.com^
 ||collector-*.luigisbox.com^
 ||ping*.qq.com^
@@ -237,7 +233,6 @@ rgmechanicsgames.com*VPN.exe
 ||sd.yhzzzs*.com^
 ||w*.*skwai.com^
 ||stun.*.kugou.com^
-||ysdm*.ys137.com.cn^
 ||qn-*pcdn.cdn.huya.com^
 ||zazgiyoh*.world^
 ||collector-*.us.tvsquared.com^
@@ -250,18 +245,19 @@ rgmechanicsgames.com*VPN.exe
 ||www.xxmh*.com^
 ||ax.*.ifeng.com^
 ||ajx*.online^
-||cas.*.criteo.com^
 ||n*adserv.com^
 ||zbc6hy*.live^
 ||mobileanalytics.*.amazonaws.com^
 ||ads.*.yahoo.com^
 ||a*.chajiaotong.com^
 ||gads*s.com^
+||ac*.786ip.com^
 ||ad-host-backup-*.s3.*.amazonaws.com^
 ||geotargetly-api-*.com^
 ||fads*z.com^
 ||prod.*.publishers.advertising.a2z.com^
 ||display-ad-*.kgslb.com^
+||dm*.yxlady.com^
 ||ej1*.online^
 ||log-*.epicdn.me^
 ||mistat.*.xiaomi.com^
@@ -328,9 +324,9 @@ rgmechanicsgames.com*VPN.exe
 ||bdlm*.hc360.com^
 ||aj1*.xyz^
 ||chat*-ce.chatdealer.jp^
-||ya*.dwstatic.com^
 ||collector-*.px-cloud.net^
 ||iad-*.braze.com^
+||d*.xinshipu.com^
 ||bjsvp*.space^
 ||log-*.previewnetworks.com^
 ||mads*z.com^
@@ -557,6 +553,7 @@ analytics-*.aasaam.com
 ||hw-sh-pcdn-*.biliapi.net^
 ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^
 ||faro-collector-prod-*.grafana.net^
+||ysdm*.ys137.com.cn^
 ||sgtm.fashionunited.
 ||api-*.hismarttv.com^
 ||partner.superbahisaffiliates*.com^
@@ -744,6 +741,7 @@ analytics-*.aasaam.com
 |a.klaviyo.com^
 ||ad.*.doubleclick.net^
 ||analytics*.carambo.la^
+||ya*.dwstatic.com^
 ||thegreatesthits.
 ||geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com^
 ||sgtm.wimdu.
@@ -757,5 +755,4 @@ analytics-*.aasaam.com
 ||touch.yesim.
 ||v*.sitecounter.site^
 ||imgpfx.arenavision.
-||ad*.aginomoto.com
 ||entry-verifed-cdn.
