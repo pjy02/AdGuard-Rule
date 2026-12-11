@@ -1,6 +1,6 @@
 ! Title: hosts
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-10 10:10:30
+! Update time: 2026-12-11 13:08:18
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -580,7 +580,6 @@
 0.0.0.0 v10-win.vortex.data.microsoft.com.akadns.net
 0.0.0.0 secure.adnxs.com
 0.0.0.0 cds407.fra.llnw.net
-0.0.0.0 b.rad.msn.com
 0.0.0.0 cds458.lcy.llnw.net
 0.0.0.0 win8.ipv6.microsoft.com
 0.0.0.0 spynetalt.microsoft.com
@@ -646,8 +645,6 @@
 0.0.0.0 bn4sch101121714.wns.windows.com
 0.0.0.0 uks.b.prd.ags.trafficmanager.net
 0.0.0.0 cds1289.lon.llnw.net
-0.0.0.0 aka-cdn-ns.adtech.de
-0.0.0.0 bs.serving-sys.com
 0.0.0.0 cds21309.lon.llnw.net
 0.0.0.0 schemas.microsoft.akadns.net
 0.0.0.0 alpha.telemetry.microsoft.com
@@ -5695,8 +5692,8 @@
 0.0.0.0 make-money.shengen.ru
 0.0.0.0 imgg-cdn.adskeeper.co.uk
 0.0.0.0 imp.adsmogo.com
-0.0.0.0 coin-hive.com
 0.0.0.0 www.theskinnyschool.com
+0.0.0.0 coin-hive.com
 0.0.0.0 hungfei.com
 0.0.0.0 i.casalemedia.com
 0.0.0.0 laptopmag.122.2o7.net
@@ -6995,8 +6992,8 @@
 0.0.0.0 kweiqox.beauty
 0.0.0.0 preventadmission.com
 0.0.0.0 inmobi-match.dotomi.com
-0.0.0.0 miner.pr0gramm.com
 0.0.0.0 adserver9.contextad.com
+0.0.0.0 miner.pr0gramm.com
 0.0.0.0 doors.co.kr
 0.0.0.0 aax-us-east.amazon-adsystem.com
 0.0.0.0 www.tvccpt.com
@@ -7528,6 +7525,7 @@
 0.0.0.0 counter45.bravenet.com
 0.0.0.0 mabtech.fr
 0.0.0.0 dev101.hitbox.com
+0.0.0.0 millida.net/
 0.0.0.0 celestia.es
 0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 mezmerband.com
@@ -8592,9 +8590,9 @@
 0.0.0.0 www.novelsys.co
 0.0.0.0 c.statcounter.com
 0.0.0.0 clickauditor.net
-0.0.0.0 ws06.crypto-loot.com
 0.0.0.0 directleads.com
 0.0.0.0 prjcq.com
+0.0.0.0 ws06.crypto-loot.com
 0.0.0.0 blackwhitebags.com
 0.0.0.0 berlinprotocols.shop
 0.0.0.0 ertopcu.com
@@ -9897,6 +9895,7 @@
 0.0.0.0 paradise.homemortgageblog.info
 0.0.0.0 windows-several-update.com
 0.0.0.0 syndication.exoclick.com
+0.0.0.0 b.rad.msn.com
 0.0.0.0 canuckmethod.com
 0.0.0.0 ads.courierpostonline.com
 0.0.0.0 oascentral.houstonpress.com
@@ -10276,8 +10275,8 @@
 0.0.0.0 delivery.adnuntius.com
 0.0.0.0 scnet.tv
 0.0.0.0 vinoscout.fr
-0.0.0.0 ws24.crypto-loot.com
 0.0.0.0 w19.hitbox.com
+0.0.0.0 ws24.crypto-loot.com
 0.0.0.0 mdwardmore.112.2o7.net
 0.0.0.0 smetrics.att.com
 0.0.0.0 stats1.corusradio.com
@@ -11982,6 +11981,7 @@
 0.0.0.0 ldglob02.adtech.fr
 0.0.0.0 ad.kataweb.it
 0.0.0.0 reklam.arabul.com
+0.0.0.0 bs.serving-sys.com
 0.0.0.0 tongji.baidu.com
 0.0.0.0 dcads.sina.com.cn
 0.0.0.0 ccb.myzen.co.uk
@@ -13041,9 +13041,9 @@
 0.0.0.0 go.bb007.bbelements.com
 0.0.0.0 praktijkewalts.info
 0.0.0.0 sweetsforfree.com
-0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 blogads.com
 0.0.0.0 mediation.adnxs.com
+0.0.0.0 ws50.crypto-loot.com
 0.0.0.0 hi.5.p2l.info
 0.0.0.0 ws01.do.nu
 0.0.0.0 mailtrack.me
@@ -14749,8 +14749,8 @@
 0.0.0.0 logv14.xiti.com
 0.0.0.0 cgirm.greatfallstribune.com
 0.0.0.0 ads.examiner.net
-0.0.0.0 ws23.crypto-loot.com
 0.0.0.0 femaleviagra.findmenow.info
+0.0.0.0 ws23.crypto-loot.com
 0.0.0.0 convnjmp.basebanner.com
 0.0.0.0 askubal.fr
 0.0.0.0 ads.bbcworld.com
@@ -14762,6 +14762,7 @@
 0.0.0.0 www.pubdirecte.com
 0.0.0.0 movieads.imgs.sapo.pt
 0.0.0.0 www.rtcode.com
+0.0.0.0 aka-cdn-ns.adtech.de
 0.0.0.0 c.at.msn.com
 0.0.0.0 cloudadservers.com
 0.0.0.0 tr.outbrain.com
