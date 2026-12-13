@@ -1,6 +1,6 @@
 ! Title: regex
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-12 12:58:20
+! Update time: 2026-12-13 11:45:01
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -647,6 +647,7 @@ analytics-*.aasaam.com
 ||flurry.agentportal-*.yahoodns.net^
 ||servo-report.keepstreams.*^
 ||analytics.*.sky.com^
+||vitals-prod-*.run.app^
 ||logreport-global-dual.cool*cloud.com^
 ||htm*.hepsiburada.com^
 ||clog*.yuanfudao.com^
@@ -755,5 +756,5 @@ analytics-*.aasaam.com
 ||touch.yesim.
 ||v*.sitecounter.site^
 ||ad*.aginomoto.com
-||entry-verifed-cdn.
 ||imgpfx.arenavision.
+||entry-verifed-cdn.
