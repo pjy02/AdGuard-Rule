@@ -1,6 +1,6 @@
 ! Title: hosts
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-14 11:03:47
+! Update time: 2026-12-16 13:29:57
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -14710,6 +14710,7 @@
 0.0.0.0 martinsmith.nl
 0.0.0.0 sabafon.info
 0.0.0.0 adservice.google.co.za
+0.0.0.0 socrepes.shop
 0.0.0.0 www.twofish.freeuk.com
 0.0.0.0 landing.aaroninjections.com
 0.0.0.0 openx2-match.dotomi.com
@@ -15634,7 +15635,6 @@
 127.0.0.1 gdn.socdm.com
 127.0.0.1 cdn.usebutton.com
 127.0.0.1 g.doubleclick.net
-127.0.0.1 cdn.bluebillywig.com
 127.0.0.1 cdn-magiclinks.trackonomics.net
 127.0.0.1 x.dlx.addthis.com
 127.0.0.1 extend.tv
@@ -19592,7 +19592,6 @@
 127.0.0.1 s.go-mpulse.net
 127.0.0.1 tagr-gcp-odr-use1.mookie1.com
 127.0.0.1 adnium.com
-127.0.0.1 www.usefomo.com
 127.0.0.1 cdn.adgrx.com
 127.0.0.1 tr2.smarterhq.io
 127.0.0.1 voxcustomdfp152282307853.s.moatpixel.com
