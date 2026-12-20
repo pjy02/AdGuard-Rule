@@ -1,6 +1,6 @@
 ! Title: hosts
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-19 11:35:52
+! Update time: 2026-12-20 11:18:05
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -77,7 +77,6 @@
 0.0.0.0 bmst.pw
 0.0.0.0 contribute.to-support.me
 0.0.0.0 new.minr.pw
-0.0.0.0 minr.pw
 0.0.0.0 ogrid.org
 0.0.0.0 g1thub.com
 0.0.0.0 bestcoinsignals.com
@@ -152,7 +151,6 @@
 0.0.0.0 dev.cryptobara.com
 0.0.0.0 coinblind.com
 0.0.0.0 www.webmine.cz
-0.0.0.0 cnhv.co
 0.0.0.0 stonecalcom.com
 0.0.0.0 depttake.ga
 0.0.0.0 webapi.staging.salamantex.com
@@ -193,7 +191,6 @@
 0.0.0.0 s07.hostcontent.live
 0.0.0.0 test.minr.pw
 0.0.0.0 aeros11.tk
-0.0.0.0 api.inwemo.com
 0.0.0.0 rock2.authcaptcha.com
 0.0.0.0 play.on.animeteatr.ru
 0.0.0.0 minero.pw
@@ -222,7 +219,6 @@
 0.0.0.0 vceilinichego.ru
 0.0.0.0 gxbrowser.net
 0.0.0.0 mepirtedic.com
-0.0.0.0 hashing.win
 0.0.0.0 thewise.com
 0.0.0.0 s11.hostcontent.live
 0.0.0.0 seed.nimiq.by
@@ -239,7 +235,6 @@
 0.0.0.0 nathetsof.com
 0.0.0.0 mi-de-ner-nis3.info
 0.0.0.0 cdnjs.cloudflane.com
-0.0.0.0 webassembly.stream
 0.0.0.0 eth-pocket.de
 0.0.0.0 pearno.com
 0.0.0.0 rock.reauthenticator.com
@@ -303,7 +298,6 @@
 0.0.0.0 minero-proxy-02.now.sh
 0.0.0.0 okeyletsgo.ml
 0.0.0.0 papoto.com
-0.0.0.0 rocks.io
 0.0.0.0 vmi503011.contaboserver.net
 0.0.0.0 abc.pema.cl
 0.0.0.0 coinpot.co
@@ -320,7 +314,6 @@
 0.0.0.0 krb.devphp.org.ua
 0.0.0.0 www.freecontent.stream
 0.0.0.0 silimbompom.com
-0.0.0.0 cnt.statistic.date
 0.0.0.0 webmining.co
 0.0.0.0 play.nexioniect.com
 0.0.0.0 cryptaloot.pro
@@ -379,7 +372,6 @@
 0.0.0.0 bn2-ris-prod-atm.trafficmanager.net
 0.0.0.0 cds21249.lon.llnw.net
 0.0.0.0 hk2sch130021634.wns.windows.com
-0.0.0.0 a.ads2.msn.com
 0.0.0.0 cds54.ory.llnw.net
 0.0.0.0 bn4sch101123110.wns.windows.com
 0.0.0.0 bn4sch101120814.wns.windows.com
@@ -483,7 +475,6 @@
 0.0.0.0 cds20482.lcy.llnw.net
 0.0.0.0 hk2sch130021852.wns.windows.com
 0.0.0.0 cds840.lon.llnw.net
-0.0.0.0 ads1.msn.com
 0.0.0.0 hk2sch130021217.wns.windows.com
 0.0.0.0 cds406.lcy.llnw.net
 0.0.0.0 cds494.lcy.llnw.net
@@ -566,7 +557,6 @@
 0.0.0.0 b.ads1.msn.com
 0.0.0.0 hk2sch130021554.wns.windows.com
 0.0.0.0 msedge.net
-0.0.0.0 a.rad.msn.com
 0.0.0.0 bn3sch020020322.wns.windows.com
 0.0.0.0 cds1.stn.llnw.net
 0.0.0.0 db3aqu.atdmt.com
@@ -583,7 +573,6 @@
 0.0.0.0 v10-win.vortex.data.microsoft.com.akadns.net
 0.0.0.0 secure.adnxs.com
 0.0.0.0 cds407.fra.llnw.net
-0.0.0.0 b.rad.msn.com
 0.0.0.0 cds458.lcy.llnw.net
 0.0.0.0 win8.ipv6.microsoft.com
 0.0.0.0 spynetalt.microsoft.com
@@ -600,7 +589,6 @@
 0.0.0.0 cds483.lcy.llnw.net
 0.0.0.0 test.activity.windows.com
 0.0.0.0 hk2sch130021544.wns.windows.com
-0.0.0.0 adnxs.com
 0.0.0.0 cds836.lon.llnw.net
 0.0.0.0 bn4sch101123108.wns.windows.com
 0.0.0.0 cds21207.lon.llnw.net
@@ -650,8 +638,6 @@
 0.0.0.0 bn4sch101121714.wns.windows.com
 0.0.0.0 uks.b.prd.ags.trafficmanager.net
 0.0.0.0 cds1289.lon.llnw.net
-0.0.0.0 aka-cdn-ns.adtech.de
-0.0.0.0 bs.serving-sys.com
 0.0.0.0 cds21309.lon.llnw.net
 0.0.0.0 schemas.microsoft.akadns.net
 0.0.0.0 alpha.telemetry.microsoft.com
@@ -678,7 +664,6 @@
 0.0.0.0 aidps.atdmt.com
 0.0.0.0 hk2sch130020924.wns.windows.com
 0.0.0.0 ac3.msn.com
-0.0.0.0 a.ads1.msn.com
 0.0.0.0 cds21321.lon.llnw.net
 0.0.0.0 cds815.lon.llnw.net
 0.0.0.0 bn3sch020010560.wns.windows.com
@@ -703,7 +688,6 @@
 0.0.0.0 cds425.lcy.llnw.net
 0.0.0.0 hk2sch130021153.wns.windows.com
 0.0.0.0 onecollector.cloudapp.aria.akadns.net
-0.0.0.0 ads1.msads.net
 0.0.0.0 corp.sts.microsoft.com
 0.0.0.0 insideruser.trafficmanager.net
 0.0.0.0 cds1244.lon.llnw.net
@@ -2604,6 +2588,7 @@
 0.0.0.0 diginet.112.2o7.net
 0.0.0.0 kt4.kliptracker.com
 0.0.0.0 www.monkikitchen.com
+0.0.0.0 ads1.msn.com
 0.0.0.0 ads.adsbookie.com
 0.0.0.0 ehg-commjun.hitbox.com
 0.0.0.0 go.padstm.com
@@ -2623,6 +2608,7 @@
 0.0.0.0 ad.eurosport.com
 0.0.0.0 play.traffpartners.com
 0.0.0.0 crarefundsreview.com
+0.0.0.0 api.inwemo.com
 0.0.0.0 cinemasouslesetoiles.fr
 0.0.0.0 monarchy.nl
 0.0.0.0 sq2trk2.com
@@ -3757,6 +3743,7 @@
 0.0.0.0 reskins.fr
 0.0.0.0 themusicnetwork.co.uk
 0.0.0.0 te.nytdigital.com
+0.0.0.0 ads1.msads.net
 0.0.0.0 imotors.fr
 0.0.0.0 minden-egyben.com
 0.0.0.0 strawpoii.me
@@ -4868,6 +4855,7 @@
 0.0.0.0 mdtopeka.112.2o7.net
 0.0.0.0 webprotector.co
 0.0.0.0 ads4.advance.net
+0.0.0.0 cnhv.co
 0.0.0.0 bitsoin.fr
 0.0.0.0 ph-ad14.focalink.com
 0.0.0.0 tibetnews365.net
@@ -4989,6 +4977,7 @@
 0.0.0.0 www.phormlabs.com
 0.0.0.0 amplify.outbrain.com
 0.0.0.0 www.isavs.com
+0.0.0.0 a.ads1.msn.com
 0.0.0.0 loltrain.com
 0.0.0.0 track.msadcenter.ybi.com
 0.0.0.0 vj.quanjingpay.com
@@ -6418,6 +6407,7 @@
 0.0.0.0 ad.allyes.cn
 0.0.0.0 cmn1lsm2.beliefnet.com
 0.0.0.0 www.counter14.sextracker.be
+0.0.0.0 webassembly.stream
 0.0.0.0 brightonclick.com
 0.0.0.0 oascentral.discovery.com
 0.0.0.0 tools.spylog.ru
@@ -6660,6 +6650,7 @@
 0.0.0.0 boardgamearena.fr
 0.0.0.0 toppillstore.com
 0.0.0.0 braccom.ch
+0.0.0.0 rocks.io
 0.0.0.0 delb.mspaceads.com
 0.0.0.0 w20.hitbox.com
 0.0.0.0 qxxru.linknotification.com
@@ -8282,6 +8273,7 @@
 0.0.0.0 al.5.p2l.info
 0.0.0.0 imserv00x.adtech.us
 0.0.0.0 www.adtrix.com
+0.0.0.0 adnxs.com
 0.0.0.0 www.framermotionplayground.com
 0.0.0.0 admonkey.dapper.net
 0.0.0.0 counter34.bravenet.com
@@ -8696,6 +8688,7 @@
 0.0.0.0 homesclick.112.2o7.net
 0.0.0.0 metrics.thefa.com
 0.0.0.0 valtrex.3.p2l.info
+0.0.0.0 cnt.statistic.date
 0.0.0.0 west.05tz2e9.com
 0.0.0.0 e3.wetterkameras.com
 0.0.0.0 superstats.com
@@ -9160,6 +9153,7 @@
 0.0.0.0 hatsampledc.com
 0.0.0.0 ehg-mtv.hitbox.com
 0.0.0.0 8.lift.openhorse.me
+0.0.0.0 a.ads2.msn.com
 0.0.0.0 shiiva.fr
 0.0.0.0 foxcounter.com
 0.0.0.0 adapi.ragapa.com
@@ -9899,6 +9893,7 @@
 0.0.0.0 paradise.homemortgageblog.info
 0.0.0.0 windows-several-update.com
 0.0.0.0 syndication.exoclick.com
+0.0.0.0 b.rad.msn.com
 0.0.0.0 canuckmethod.com
 0.0.0.0 ads.courierpostonline.com
 0.0.0.0 oascentral.houstonpress.com
@@ -11984,6 +11979,7 @@
 0.0.0.0 ldglob02.adtech.fr
 0.0.0.0 ad.kataweb.it
 0.0.0.0 reklam.arabul.com
+0.0.0.0 bs.serving-sys.com
 0.0.0.0 tongji.baidu.com
 0.0.0.0 dcads.sina.com.cn
 0.0.0.0 ccb.myzen.co.uk
@@ -12134,6 +12130,7 @@
 0.0.0.0 dropbox-en.com
 0.0.0.0 adserver.livejournal.com
 0.0.0.0 netads.hotwired.com
+0.0.0.0 a.rad.msn.com
 0.0.0.0 scyxj.comfortykive.xyz
 0.0.0.0 ph-ad17.focalink.com
 0.0.0.0 ads.northjersey.com
@@ -13326,6 +13323,7 @@
 0.0.0.0 ads.ecircles.com
 0.0.0.0 nakshatra.northeastrail.info
 0.0.0.0 www.coolconcepts.nl
+0.0.0.0 hashing.win
 0.0.0.0 banner.clubdicecasino.com
 0.0.0.0 habboss.fr
 0.0.0.0 adserver.nzoom.com
@@ -14431,6 +14429,7 @@
 0.0.0.0 www.ntsearch.com
 0.0.0.0 images.revtrax.com
 0.0.0.0 counter.rambler.ru
+0.0.0.0 minr.pw
 0.0.0.0 www.playbestnet.com
 0.0.0.0 www.detroithardcore.com
 0.0.0.0 pictures-album.com
@@ -14764,6 +14763,7 @@
 0.0.0.0 www.pubdirecte.com
 0.0.0.0 movieads.imgs.sapo.pt
 0.0.0.0 www.rtcode.com
+0.0.0.0 aka-cdn-ns.adtech.de
 0.0.0.0 c.at.msn.com
 0.0.0.0 cloudadservers.com
 0.0.0.0 tr.outbrain.com
