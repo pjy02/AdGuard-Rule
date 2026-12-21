@@ -1,6 +1,6 @@
 ! Title: hosts
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-21 11:40:28
+! Update time: 2026-12-22 04:42:21
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
