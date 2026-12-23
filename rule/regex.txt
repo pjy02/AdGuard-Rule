@@ -1,6 +1,6 @@
 ! Title: regex
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-23 12:30:35
+! Update time: 2026-12-24 02:34:01
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -120,7 +120,6 @@
 ||cnzz.
 ||adsfile.
 ||adserver.
-||adservice.
 ||adpic.
 ||sax.sina.
 ||biz5.
@@ -153,6 +152,7 @@ MRelateFeedAd
 ||adcolony.
 ||advertising.
 ||showad*
+||adservice.
 ||pagead.
 ||djjca.
 ||imageadv.
@@ -222,7 +222,6 @@ rgmechanicsgames.com*VPN.exe
 |167.206.10.148^
 ||fxhpaoxqyajvmdg.
 ||advertising.civitai.
-||ad*.aginomoto.com
 ||pangolin-sdk-toutiao*.com^
 ||collector-*.luigisbox.com^
 ||ping*.qq.com^
@@ -759,3 +758,4 @@ analytics-*.aasaam.com
 ||v*.sitecounter.site^
 ||imgpfx.arenavision.
 ||entry-verifed-cdn.
+||ad*.aginomoto.com
