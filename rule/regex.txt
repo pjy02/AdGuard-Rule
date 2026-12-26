@@ -1,6 +1,6 @@
 ! Title: regex
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-26 02:13:23
+! Update time: 2026-12-26 12:15:19
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -190,7 +190,6 @@ advertisers.js|
 ||advertise.
 ||ap*.pl520.com^
 ||reachableads-av.*.amazonaws.com^
-||pijama.*.elasticbeanstalk.com^
 ||ads*.dfiles.eu^
 ||valentine.xhamster.*^
 ||ad-host-backup-*.aliyuncs.com^
@@ -380,6 +379,7 @@ analytics-*.aasaam.com
 ||iptracker-lb-*.amazonaws.com^
 ||sax*.sina.
 ||putrr*.com^
+||pijama.*.elasticbeanstalk.com^
 ||ad*.wisenut.co.kr^
 ||ali-bj-pcdn-*.biliapi.net^
 ||tccd.douglas.
@@ -756,6 +756,6 @@ analytics-*.aasaam.com
 ||collector*.ex.co^
 ||touch.yesim.
 ||v*.sitecounter.site^
+||imgpfx.arenavision.
 ||ad*.aginomoto.com
 ||entry-verifed-cdn.
-||imgpfx.arenavision.
