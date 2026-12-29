@@ -1,6 +1,6 @@
 ! Title: regex
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2026-12-29 13:39:31
+! Update time: 2026-12-30 03:31:22
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -190,6 +190,7 @@ advertisers.js|
 ||advertise.
 ||ap*.pl520.com^
 ||reachableads-av.*.amazonaws.com^
+||pijama.*.elasticbeanstalk.com^
 ||ads*.dfiles.eu^
 ||valentine.xhamster.*^
 ||ad-host-backup-*.aliyuncs.com^
@@ -230,6 +231,7 @@ rgmechanicsgames.com*VPN.exe
 ||w*.*skwai.com^
 ||ccm*.hamburg-magazin.de^
 ||stun.*.kugou.com^
+||ysdm*.ys137.com.cn^
 ||qn-*pcdn.cdn.huya.com^
 ||zazgiyoh*.world^
 ||collector-*.us.tvsquared.com^
@@ -379,7 +381,6 @@ analytics-*.aasaam.com
 ||iptracker-lb-*.amazonaws.com^
 ||sax*.sina.
 ||putrr*.com^
-||pijama.*.elasticbeanstalk.com^
 ||ad*.wisenut.co.kr^
 ||ali-bj-pcdn-*.biliapi.net^
 ||tccd.douglas.
@@ -449,6 +450,7 @@ analytics-*.aasaam.com
 ||attr-logs.*.amazonaws.com^
 ||host*.rigbyandpeller.com^
 ||clickhouse-collector.*.prod.plat.agency^
+||tra-*.free-reels.com^
 ||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
 ||logs.collector.*.cloud.solarwinds.com^
 ||xlog*-*.tiktokv.com^
@@ -553,7 +555,6 @@ analytics-*.aasaam.com
 ||hw-sh-pcdn-*.biliapi.net^
 ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^
 ||faro-collector-prod-*.grafana.net^
-||ysdm*.ys137.com.cn^
 ||sgtm.fashionunited.
 ||api-*.hismarttv.com^
 ||partner.superbahisaffiliates*.com^
