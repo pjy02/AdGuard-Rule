@@ -1,6 +1,6 @@
 ! Title: hosts
 ! Description: AdGuard、AdGuardHome广告过滤规则合并/去重
-! Update time: 2027-01-02 12:33:47
+! Update time: 2027-01-03 01:49:01
 ! Homepage: https://github.com/pjy02/AdGuard-Rule
 
 
@@ -8670,6 +8670,7 @@
 0.0.0.0 www1.bannerspace.com
 0.0.0.0 www7.counter.bloke.com
 0.0.0.0 ads138.console.adtarget.com.tr
+0.0.0.0 arvix.org
 0.0.0.0 www.greasypalm.com
 0.0.0.0 ad-mediation.tuanguwen.com
 0.0.0.0 ads.iwon.com
